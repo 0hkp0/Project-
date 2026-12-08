@@ -1,0 +1,23 @@
+PHISHING URL ANALYSIS
+=====================
+
+URL:
+http://secure-login.example-security-test.com/verify
+
+Protocol:
+HTTP
+
+Subdomain:
+secure-login
+
+Domain:
+example-security-test.com
+
+Path:
+/verify
+
+Initial observations:
+- URL uses HTTP rather than HTTPS.
+- Subdomain contains the word "login".
+- URL contains an account verification path.
+- The URL should be investigated further before determining whether it is malicious.

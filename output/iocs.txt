@@ -1,0 +1,35 @@
+# Phishing Triage - Initial IOCs
+
+Domain:
+example-security-test.com
+
+URL:
+http://secure-login.example-security-test.com/verify
+
+IP addresses:
+192.0.2.25
+192.0.2.10
+
+Email:
+support@example-security-test.com
+
+DNS Investigation Practice Domain:
+google.com
+
+A/IPv4:
+See dns_investigation.txt
+
+AAAA/IPv6:
+See dns_investigation.txt
+
+MX:
+See dns_investigation.txt
+
+NS:
+See dns_investigation.txt
+
+SPF:
+See dns_investigation.txt
+
+DMARC:
+See dns_investigation.txt

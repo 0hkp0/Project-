@@ -1,0 +1,15 @@
+AUTOMATED IOC EXTRACTION
+========================
+
+[IP ADDRESSES]
+192.0.2.10
+192.0.2.25
+20260924101500
+2026 10:15
+
+[URLS]
+
+[EMAIL ADDRESSES]
+20260924101500.12345@example-security-test.com
+student@example.com
+support@example-security-test.com

@@ -1,0 +1,36 @@
+From: "IT Support" <support@example-security-test.com>
+To: student@example.com
+Subject: Urgent: Your Account Will Be Suspended
+Date: Thu, 24 Sep 2026 10:15:00 +0530
+Message-ID: <20260924101500.12345@example-security-test.com>
+Return-Path: <support@example-security-test.com>
+
+Received: from mail.example-security-test.com (192.0.2.25)
+    by mail.example.com (192.0.2.10)
+    with ESMTP id ABC123
+    for <student@example.com>;
+    Thu, 24 Sep 2026 10:15:00 +0530
+
+Authentication-Results: mail.example.com;
+    spf=fail smtp.mailfrom=example-security-test.com;
+    dkim=none;
+    dmarc=fail header.from=example-security-test.com
+
+MIME-Version: 1.0
+Content-Type: text/plain
+
+Dear User,
+
+We detected unusual activity on your account.
+
+Your account will be suspended within 24 hours unless you verify
+your account immediately.
+
+Verify your account here:
+
+http://secure-login.example-security-test.com/verify
+
+Failure to complete verification may result in permanent suspension.
+
+Regards,
+IT Support Team

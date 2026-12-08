@@ -1,0 +1,33 @@
+ATTACHMENT / FILE ANALYSIS
+==========================
+
+File Name:
+invoice.pdf
+
+Claimed File Type:
+PDF
+
+Actual File Type:
+ASCII text / text/plain
+
+File Type Mismatch:
+YES
+
+SHA-256:
+426a09ad77ad3c7350848b02080496eb94f5e81cb00df8171fa6e4d86188fdc9
+
+Metadata:
+See exiftool output.
+
+Strings Analysis:
+No suspicious commands or URLs identified in the simulated sample.
+
+Initial Assessment:
+The file extension does not match the actual file type.
+This is a suspicious characteristic that would require further
+investigation in a real phishing case.
+
+Investigator Note:
+File extension alone should not be trusted. The actual file type,
+metadata, hashes and content should be examined during phishing
+triage.

@@ -1,0 +1,32 @@
+FINAL IOC LIST
+==============
+
+[DOMAIN]
+example-security-test.com
+
+[URL]
+http://secure-login.example-security-test.com/verify
+
+[EMAIL]
+support@example-security-test.com
+
+[IP ADDRESSES]
+192.0.2.25
+192.0.2.10
+
+[ATTACHMENT]
+invoice.pdf
+
+[SHA-256]
+See output/attachment_hash.txt
+
+[NOTES]
+The domain, URL, email address and IP addresses were extracted
+from the simulated phishing email and header.
+
+The attachment was analyzed separately and its SHA-256 hash
+was calculated for identification.
+
+The indicators are from a controlled training environment.
+They should not be treated as evidence of a real-world malicious
+infrastructure.

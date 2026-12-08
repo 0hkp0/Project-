@@ -1,0 +1,25 @@
+IP & INFRASTRUCTURE ANALYSIS
+============================
+
+Practice Domain:
+google.com
+
+Resolved IP:
+[ENTER THE IP USED]
+
+Reverse DNS:
+[ENTER RESULT FROM reverse_dns.txt]
+
+WHOIS:
+See whois.txt
+
+ASN:
+[ENTER ASN IF AVAILABLE]
+
+Network/Organization:
+[ENTER ORGANIZATION IF AVAILABLE]
+
+Investigator Note:
+The IP and infrastructure information provides contextual
+information about the hosting/network environment. IP ownership
+alone does not establish that an IP or organization is malicious.

@@ -1,0 +1,33 @@
+IOC SUMMARY
+===========
+
+Total IOC Categories:
+5
+
+Domain:
+example-security-test.com
+
+URL:
+http://secure-login.example-security-test.com/verify
+
+Email:
+support@example-security-test.com
+
+IP Addresses:
+192.0.2.25
+192.0.2.10
+
+Attachment:
+invoice.pdf
+
+File Hash:
+SHA-256 stored in output/hashes.txt
+
+Key Observations:
+The email contains an account verification URL.
+The URL uses HTTP.
+The URL contains login/verification-related terminology.
+Authentication results in the simulated header showed SPF failure,
+no DKIM, and DMARC failure.
+The attachment filename indicates PDF, while the actual file type
+was identified separately during Stage 6.

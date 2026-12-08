@@ -1,0 +1,6 @@
+CIDR:           142.250.0.0/15
+NetName:        GOOGLE
+OriginAS:       
+Organization:   Google LLC (GOGL)
+OrgName:        Google LLC
+Country:        US

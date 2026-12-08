@@ -1,0 +1,19 @@
+NORMALIZED IOC LIST
+===================
+
+TYPE        | INDICATOR                                            | SOURCE
+------------|------------------------------------------------------|----------------
+DOMAIN      | example-security-test.com                            | Email body
+URL         | http://secure-login.example-security-test.com/verify | Email body
+EMAIL       | support@example-security-test.com                    | Email header
+IP          | 192.0.2.25                                           | Email header
+IP          | 192.0.2.10                                           | Email header
+FILE        | invoice.pdf                                          | Attachment
+SHA256      | See output/hashes.txt                                | Attachment
+
+ENVIRONMENT:
+Controlled phishing-analysis training environment
+
+NOTE:
+Indicators in this project are simulated/training data.
+They should not be treated as confirmed malicious indicators.

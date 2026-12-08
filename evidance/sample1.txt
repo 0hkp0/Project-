@@ -1,0 +1,20 @@
+From: IT Support <support@example-security-test.com>
+To: student@example.com
+Subject: Urgent: Your Account Will Be Suspended
+Date: Tue, 08 Sep 2026 10:15:00 +0530
+
+Dear User,
+
+We detected unusual activity on your account.
+
+Your account will be suspended within 24 hours unless you verify
+your account immediately.
+
+Verify your account here:
+
+http://secure-login.example-security-test.com/verify
+
+Failure to complete verification may result in permanent suspension.
+
+Regards,
+IT Support Team

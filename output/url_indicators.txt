@@ -1,0 +1,30 @@
+URL INDICATOR CHECK
+===================
+
+URL:
+http://secure-login.example-security-test.com/verify
+
+[+] Protocol
+HTTP
+
+[+] IP address used instead of hostname?
+No
+
+[+] Login-related keyword
+Yes - "login"
+
+[+] Verification-related keyword
+Yes - "verify"
+
+[+] URL encoding detected?
+No
+
+[+] Complex query parameters?
+No
+
+[+] Excessive URL length?
+No
+
+[+] Initial assessment
+Suspicious characteristics are present, but the URL requires
+further domain and DNS investigation before a final determination.
